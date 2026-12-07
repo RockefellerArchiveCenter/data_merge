@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.9](https://github.com/RockefellerArchiveCenter/data_merge/compare/v1.0.8...v1.0.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([52c0376](https://github.com/RockefellerArchiveCenter/data_merge/commit/52c03766f89a8d1b419018e5771adac9d6b74c62))
+* **deps:** Scheduled dependency updates ([6ca9f89](https://github.com/RockefellerArchiveCenter/data_merge/commit/6ca9f895caa6a51fde91b272238a6b767ef49ce3))
+
 ## [1.0.8](https://github.com/RockefellerArchiveCenter/data_merge/compare/v1.0.7...v1.0.8) (2026-11-02)
 
 
